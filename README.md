@@ -9,7 +9,6 @@
 - [Aperçu](#aperçu)
 - [Fonctionnalités](#fonctionnalités)
 - [Stack Technique](#stack-technique)
-- [Structure du Projet](#structure-du-projet)
 - [Installation](#installation)
 - [Lancement](#lancement)
 - [Architecture](#architecture)
@@ -59,50 +58,11 @@ L'application offre une expérience fluide même en cas de réseau instable grâ
 |---|---|
 | **Expo SDK 54** | Framework React Native |
 | **Expo Router v6** | Navigation basée sur le système de fichiers |
-| **TypeScript** | Typage strict (aucun `any`) |
+| **TypeScript** | Typage strict |
 | **TanStack Query v5** | Gestion de l'état serveur, cache, mutations |
 | **AsyncStorage** | Persistance locale de la session |
 | **JSON Server** | Backend REST API simulé |
 | **StyleSheet (CSS-in-JS)** | Design avec palette blanc / bleu / vert |
-
----
-
-## 📁 Structure du Projet
-
-```
-EcoAction/
-├── app/                          # Pages Expo Router
-│   ├── _layout.tsx               # Layout racine (QueryClient + Auth)
-│   ├── index.tsx                 # Redirection initiale
-│   ├── (auth)/                   # Stack d'authentification
-│   │   ├── _layout.tsx
-│   │   ├── login.tsx
-│   │   └── register.tsx
-│   ├── (tabs)/                   # Navigation par onglets
-│   │   ├── _layout.tsx           # Tab navigator
-│   │   ├── index.tsx             # Explorer les missions
-│   │   ├── my-missions.tsx       # Mes missions
-│   │   └── profile.tsx           # Profil utilisateur
-│   └── mission/
-│       └── [id].tsx              # Détail d'une mission
-├── src/
-│   ├── api/
-│   │   └── client.ts             # Client API typé
-│   ├── context/
-│   │   └── AuthContext.tsx        # Contexte d'authentification
-│   ├── hooks/
-│   │   ├── useMissions.ts        # Hooks TanStack Query (missions)
-│   │   └── useParticipations.ts  # Hooks mutations (inscriptions)
-│   └── types/
-│       └── index.ts              # Interfaces TypeScript
-├── server/
-│   └── db.json                   # Base de données JSON Server
-├── app.json                      # Configuration Expo
-├── tsconfig.json                 # Configuration TypeScript
-├── package.json
-├── README.md
-└── TECHNICAL_NOTE.md
-```
 
 ---
 
@@ -201,8 +161,4 @@ L'inscription et l'annulation de missions utilisent le **pattern Optimistic Upda
 
 Cela garantit une expérience utilisateur réactive, même avec une connexion lente.
 
----
-
-## 📝 Licence
-
-Projet académique — Tous droits réservés.
+--- 
