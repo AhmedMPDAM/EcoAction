@@ -1,0 +1,347 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Amine Benali",
+      "email": "amine@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 5,
+      "joinedDate": "2025-09-15"
+    },
+    {
+      "id": "2",
+      "name": "Sara Idrissi",
+      "email": "sara@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 3,
+      "joinedDate": "2025-10-01"
+    },
+    {
+      "id": "3",
+      "name": "Mohamed Trabelsi",
+      "email": "mohamed@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 8,
+      "joinedDate": "2025-08-20"
+    },
+    {
+      "id": "4",
+      "name": "Leila Ferjani",
+      "email": "leila@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 6,
+      "joinedDate": "2025-07-05"
+    },
+    {
+      "id": "5",
+      "name": "Karim Salhi",
+      "email": "karim@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 4,
+      "joinedDate": "2025-09-01"
+    },
+    {
+      "id": "6",
+      "name": "Nadia Belkhodja",
+      "email": "nadia@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 12,
+      "joinedDate": "2025-06-15"
+    },
+    {
+      "id": "7",
+      "name": "Hamza Bouali",
+      "email": "hamza@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 7,
+      "joinedDate": "2025-08-10"
+    },
+    {
+      "id": "8",
+      "name": "Amina Cherif",
+      "email": "amina@eco.com",
+      "password": "$2a$10$OlpApS1JXvPLID3x8xe4FOoQoJzwIg8ARNKzWBl9eTsLwSYFp/ncK",
+      "completedMissions": 9,
+      "joinedDate": "2025-07-22"
+    },
+    {
+      "id": "7bd9",
+      "name": "Ahmed Abdelkader",
+      "email": "ahmedabkw1@gmail.com",
+      "password": "$2a$10$h8LBVtTKnTK8MWvjTBbVmOYS40kXKfnYbhyCTCGZSc8CGN.mmiGI6",
+      "completedMissions": 0,
+      "joinedDate": "2026-02-20"
+    }
+  ],
+  "missions": [
+    {
+      "id": "1",
+      "title": "Nettoyage de la Plage La Marsa",
+      "description": "Rejoignez-nous pour nettoyer la magnifique plage de La Marsa à Tunis. Nous fournirons les sacs et les gants. Ensemble, rendons notre littoral plus propre et protégeons la vie marine.",
+      "category": "beach_cleanup",
+      "date": "2026-03-15",
+      "location": "La Marsa, Tunis",
+      "totalSpots": 30,
+      "registeredCount": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?w=600"
+    },
+    {
+      "id": "2",
+      "title": "Plantation d'arbres – Forêt de Thuburbo Majus",
+      "description": "Participez à la reforestation de la forêt de Thuburbo Majus. Chaque arbre planté compte pour lutter contre le changement climatique et restaurer la biodiversité locale.",
+      "category": "tree_planting",
+      "date": "2026-03-22",
+      "location": "Thuburbo Majus, Zaghouan",
+      "totalSpots": 50,
+      "registeredCount": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600"
+    },
+    {
+      "id": "3",
+      "title": "Atelier Zéro Déchet – Fabriquer ses produits ménagers",
+      "description": "Apprenez à fabriquer vos propres produits ménagers naturels. Un geste simple pour réduire votre impact environnemental et dire adieu au plastique inutile.",
+      "category": "zero_waste",
+      "date": "2026-04-05",
+      "location": "Tunis, Bab Souika",
+      "totalSpots": 20,
+      "registeredCount": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600"
+    },
+    {
+      "id": "4",
+      "title": "Nettoyage de la Plage de Djerba Midoun",
+      "description": "Venez nettoyer la magnifique plage de Djerba. Une matinée d'action citoyenne avec un petit-déjeuner offert à tous les bénévoles.",
+      "category": "beach_cleanup",
+      "date": "2026-04-12",
+      "location": "Djerba, Midoun",
+      "totalSpots": 40,
+      "registeredCount": 23,
+      "imageUrl": "https://www.lereveildumidi.fr/images/dechets_plage.png"
+    },
+    {
+      "id": "5",
+      "title": "Plantation communautaire – Parc de Sfax",
+      "description": "Aidez-nous à embellir le parc de Sfax avec de nouveaux arbres fruitiers et ornementaux. Activité familiale ouverte à tous.",
+      "category": "tree_planting",
+      "date": "2026-04-20",
+      "location": "Sfax, Parc Central",
+      "totalSpots": 25,
+      "registeredCount": 10,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1seANoPys7dIik0_hHQBquZbQir_UxWzQg&s"
+    },
+    {
+      "id": "6",
+      "title": "Atelier Compostage Urbain",
+      "description": "Découvrez comment transformer vos déchets organiques en compost riche pour vos plantes. Atelier pratique avec kit de démarrage offert.",
+      "category": "zero_waste",
+      "date": "2026-05-03",
+      "location": "Sousse, Espace Vert Sahlaoui",
+      "totalSpots": 15,
+      "registeredCount": 14,
+      "imageUrl": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600"
+    },
+    {
+      "id": "7",
+      "title": "Nettoyage du Littoral de Hammamet",
+      "description": "Participez au nettoyage des plages de Hammamet, l'une des plus belles côtes de la Tunisie. Votre contribution est précieuse pour cet écosystème côtier.",
+      "category": "beach_cleanup",
+      "date": "2026-05-10",
+      "location": "Hammamet, Zone Touristique",
+      "totalSpots": 35,
+      "registeredCount": 28,
+      "imageUrl": "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=600"
+    },
+    {
+      "id": "8",
+      "title": "Reforestation de Gabes",
+      "description": "Aidez-nous à reverdir les zones désertiques de Gabès avec des espèces adaptées au climat régional.",
+      "category": "tree_planting",
+      "date": "2026-05-17",
+      "location": "Gabès, Zone Verte",
+      "totalSpots": 45,
+      "registeredCount": 32,
+      "imageUrl": "https://images.unsplash.com/photo-1511497584788-876760111969?w=600"
+    },
+    {
+      "id": "9",
+      "title": "Atelier Recyclage Créatif",
+      "description": "Transformez vos vieux vêtements et objets en créations utiles. Apprenez les techniques de recyclage créatif.",
+      "category": "zero_waste",
+      "date": "2026-05-24",
+      "location": "Kairouan, Centre Culturel",
+      "totalSpots": 18,
+      "registeredCount": 12,
+      "imageUrl": "https://leshameauxbio.fr/wp-content/uploads/2021/06/Recyclage-background-blanc.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Nettoyage du Sahara de Tozeur",
+      "description": "Participez au nettoyage des plages de Tozeur et préservez la biodiversité marine tunisienne.",
+      "category": "beach_cleanup",
+      "date": "2026-06-07",
+      "location": "Tozeur, Lac",
+      "totalSpots": 25,
+      "registeredCount": 18,
+      "imageUrl": "https://static.cnews.fr/sites/default/files/styles/image_372_209/public/adobestock_308279623-taille1200_6814cc46676a5.jpg?itok=ANhwsWxt"
+    },
+    {
+      "id": "11",
+      "title": "Plantation en Oasis de Douz",
+      "description": "Rejoignez une mission spéciale de plantation dans l'oasis de Douz. Restaurez les palmiers et la végétation locale.",
+      "category": "tree_planting",
+      "date": "2026-06-14",
+      "location": "Douz, Oasis",
+      "totalSpots": 30,
+      "registeredCount": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+    },
+    {
+      "id": "12",
+      "title": "Atelier Éco-Bâtiment - Matériaux Durables",
+      "description": "Découvrez les matériaux de construction durables et écologiques. Sessoin théorique et pratique.",
+      "category": "zero_waste",
+      "date": "2026-06-21",
+      "location": "Bizerte, Institut Technique",
+      "totalSpots": 22,
+      "registeredCount": 14,
+      "imageUrl": "https://pro.maison-travaux.fr/wp-content/uploads/mtpro/2022/08/des-materiaux-de-constructions-durables-pour-des-batiments-plus-ecologiques.jpg"
+    },
+    {
+      "id": "13",
+      "title": "Nettoyage Lac de Tunis",
+      "description": "Nettoyage des rives du Lac de Tunis pour préserver cet écosystème aquatique important.",
+      "category": "beach_cleanup",
+      "date": "2026-06-28",
+      "location": "Tunis, Lac",
+      "totalSpots": 40,
+      "registeredCount": 25,
+      "imageUrl": "https://cdn.unitycms.io/images/4OLA1Ebha5WAed_0cczCLH.jpg?op=ocroped&val=1200,600,1000,1000,0,0&sum=Ri7bLNg4N_E"
+    },
+    {
+      "id": "14",
+      "title": "Plantation de Mangroves à Monastir",
+      "description": "Une mission spéciale pour planter et restaurer les forêts de mangroves de Monastir, vitales pour l'écosystème côtier.",
+      "category": "tree_planting",
+      "date": "2026-07-05",
+      "location": "Monastir, Zone Côtière",
+      "totalSpots": 35,
+      "registeredCount": 22,
+      "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+    },
+    {
+      "id": "15",
+      "title": "Atelier Compostage à Tataouine",
+      "description": "Apprenez à composter vos déchets organiques dans un climat désertique.",
+      "category": "zero_waste",
+      "date": "2026-07-12",
+      "location": "Tataouine, Centre Municipal",
+      "totalSpots": 16,
+      "registeredCount": 9,
+      "imageUrl": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600"
+    }
+  ],
+  "participations": [
+    {
+      "id": "1",
+      "userId": "1",
+      "missionId": "1",
+      "registeredAt": "2026-02-10"
+    },
+    {
+      "id": "3",
+      "userId": "2",
+      "missionId": "2",
+      "registeredAt": "2026-02-15"
+    },
+    {
+      "id": "4",
+      "userId": "3",
+      "missionId": "1",
+      "registeredAt": "2026-02-08"
+    },
+    {
+      "id": "5",
+      "userId": "3",
+      "missionId": "4",
+      "registeredAt": "2026-02-14"
+    },
+    {
+      "id": "6",
+      "userId": "3",
+      "missionId": "7",
+      "registeredAt": "2026-02-18"
+    },
+    {
+      "id": "7",
+      "userId": "4",
+      "missionId": "2",
+      "registeredAt": "2026-02-11"
+    },
+    {
+      "id": "8",
+      "userId": "4",
+      "missionId": "5",
+      "registeredAt": "2026-02-16"
+    },
+    {
+      "id": "9",
+      "userId": "5",
+      "missionId": "6",
+      "registeredAt": "2026-02-13"
+    },
+    {
+      "id": "10",
+      "userId": "5",
+      "missionId": "3",
+      "registeredAt": "2026-02-17"
+    },
+    {
+      "id": "11",
+      "userId": "6",
+      "missionId": "1",
+      "registeredAt": "2026-02-09"
+    },
+    {
+      "id": "12",
+      "userId": "6",
+      "missionId": "4",
+      "registeredAt": "2026-02-12"
+    },
+    {
+      "id": "13",
+      "userId": "6",
+      "missionId": "8",
+      "registeredAt": "2026-02-19"
+    },
+    {
+      "id": "14",
+      "userId": "7",
+      "missionId": "2",
+      "registeredAt": "2026-02-10"
+    },
+    {
+      "id": "15",
+      "userId": "7",
+      "missionId": "7",
+      "registeredAt": "2026-02-15"
+    },
+    {
+      "id": "16",
+      "userId": "8",
+      "missionId": "5",
+      "registeredAt": "2026-02-11"
+    },
+    {
+      "id": "17",
+      "userId": "8",
+      "missionId": "9",
+      "registeredAt": "2026-02-18"
+    },
+    {
+      "id": "bec5",
+      "userId": "7bd9",
+      "missionId": "3",
+      "registeredAt": "2026-02-20"
+    }
+  ]
+}
